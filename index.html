@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+
+    <div class="min-h-screen p-8 bg-gray-900 flex items-center justify-center flex-col">
+
+        <div class="bg-white/80 rounded-xl p-4 w-4/5 md:w-3/5">
+
+            <div id="weatherCard" class="my-6 w-full flex items-center justify-between hidden">
+
+
+                <div>
+                    <h1 id="todayTemperature" class="text-6xl font-bold">26°C</h1>
+                    <h2 class="text-2xl font-semibold">Indore</h2>
+                </div>
+
+
+                <div class="text-center pr-8">
+                    <img id="todayIcons" class="h-20"
+                        src="https://uxwing.com/wp-content/themes/uxwing/download/weather/weather-icon.png" alt="icon">
+                    <p id="todayCondition" class="text-gray-500">Rainy</p>
+                </div>
+            </div>
+
+
+            <form>
+                <input required type="text" placeholder="Enter City Name"
+                    class="p-2 w-full border border-gray-400 rounded-md placeholder:font-semibold">
+                <button
+                    class="cursor-pointer bg-gray-500 hover:bg-gray-600 w-full my-4 p-2 rounded-md text-white font-bold">Get
+                    Weather</button>
+            </form>
+
+
+        </div>
+
+
+        <h1 id="errorHeading"></h1>
+
+
+        <div class="my-5 w-4/5 md:w-3/5 grid grid-cols-[repeat(3,1fr)] gap-2">
+
+
+            <div class="bg-white/80 w-1fr rounded-2xl p-6 shadow-lg flex flex-col items-center">
+                <h2 class="text-lg font-bold text-blue-950 mb-2">Today</h2>
+                <div id="today" class="hidden">
+                <img id="todayIcon" class="w-16 h-16 mb-2" src="https://uxwing.com/wp-content/themes/uxwing/download/weather/weather-icon.png" alt="Weather Icon">
+                <p id="todayTemp" class="text-2xl font-bold text-gray-900">21°C</p>
+                <p id="todayCond" class="text-sm text-gray-600 mt-1">Sunny</p>
+                </div>
+            </div>
+
+
+            <div class="bg-white/80 w-1fr rounded-2xl p-6 shadow-lg flex flex-col items-center">
+                <h2 class="text-lg font-bold text-blue-950 mb-2">Tomorrow</h2>
+                <div id="tomorrow" class="hidden">
+                <img id="tomorrowIcon" class="w-16 h-16 mb-2" src="https://uxwing.com/wp-content/themes/uxwing/download/weather/weather-icon.png" alt="Weather Icon">
+                <p id="tomorrowTemp" class="text-2xl font-bold text-gray-900">21°C</p>
+                <p id="tomorrowCond" class="text-sm text-gray-600 mt-1">Sunny</p>
+                </div>
+            </div>
+
+
+            <div class="bg-white/80 rounded-2xl p-6 shadow-lg flex flex-col items-center">
+                <h2 class="text-lg font-bold text-blue-950 mb-2">Day After</h2>
+                <div id="after" class ="hidden">
+                <img id="afterIcon" class="w-16 h-16 mb-2" src="https://uxwing.com/wp-content/themes/uxwing/download/weather/weather-icon.png" alt="Weather Icon">
+                <p id="afterTemp" class="text-2xl font-bold text-gray-900">21°C</p>
+                <p id="afterCond" class="text-sm text-gray-600 mt-1">Sunny</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+
+</html>
